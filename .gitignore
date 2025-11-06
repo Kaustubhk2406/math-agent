@@ -1,0 +1,14 @@
+# Virtual Environments (Crucial for keeping file size small)
+venv/
+.venv/
+
+# Python Caching and temporary files
+__pycache__/
+*.pyc
+*.log
+*.sqlite
+/results/
+
+# Local Data Index (FAISS)
+faiss_index/
+data/
